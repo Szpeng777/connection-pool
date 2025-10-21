@@ -1,0 +1,12 @@
+﻿  CommonConnectPool.cpp
+D:\C++\CommonConnectPool\CommonConnectPool\CommonConnectPool.cpp(66,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+D:\C++\CommonConnectPool\CommonConnectPool\CommonConnectPool.cpp(72,14): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  Connection.cpp
+  main.cpp
+D:\C++\CommonConnectPool\CommonConnectPool\main.cpp(112,4): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\C++\CommonConnectPool\CommonConnectPool\main.cpp(128,4): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\C++\CommonConnectPool\CommonConnectPool\main.cpp(144,4): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\C++\CommonConnectPool\CommonConnectPool\main.cpp(160,4): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  pch.cpp
+  正在生成代码...
+  CommonConnectPool.vcxproj -> D:\C++\CommonConnectPool\x64\Debug\CommonConnectPool.exe

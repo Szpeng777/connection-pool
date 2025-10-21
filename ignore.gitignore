@@ -1,0 +1,15 @@
+# VS 相关缓存和配置文件
+.vs/
+ipch/
+*.sdf
+*.suo
+*.opensdf
+*.VC.db
+
+# 编译产物
+Debug/
+Release/
+x64/
+*.obj
+*.exe
+*.dll
